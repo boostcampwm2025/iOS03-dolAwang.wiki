@@ -4,8 +4,7 @@
 [🗓️ 주간 일정표](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%97%93%EF%B8%8F-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95%ED%91%9C)
 
 ## 프로젝트
-[🧭 기획서]()
-
+[🧭 기획서]()  
 [📱 화면 설계안]()
 
 ## 🗂️ 회의록
