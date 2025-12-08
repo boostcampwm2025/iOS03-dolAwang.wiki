@@ -1,9 +1,9 @@
-## 👥 우리는 팀
+## ▪️ 우리는 팀
 [⚔️ 그라운드 룰](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%E2%9A%94%EF%B8%8F%C2%A0%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)  
 [⛳️ 목표](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%E2%9B%B3%EF%B8%8F-%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%AA%A9%ED%91%9C)  
 [🗓️ 주간 일정표](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%97%93%EF%B8%8F-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95%ED%91%9C)
 
-## 🧱 프로젝트
+## ▪️ 프로젝트
 [🧭 기획서]()  
 [📱 화면 설계안]()  
 [👤 유저 시나리오]()  
