@@ -5,7 +5,7 @@
 
 ## ▪️ 프로젝트
 [🧭 기획서](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%EA%B8%B0%ED%9A%8D%EC%95%88)  
-[📱 화면 설계안](https://www.figma.com/design/SHuUhhD7RAlLo2KQAF6RMm/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=IdcVGXlKrlmer2oW-1)  
+[📱 화면 설계안](https://www.figma.com/design/SHuUhhD7RAlLo2KQAF6RMm/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=IXguTn3CR8q5H2iU-1)  
 [👤 유저 시나리오 (추가 이전)]()  
 [🎲 API 명세서 (추가 이전)]()
 
