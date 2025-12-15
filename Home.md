@@ -24,7 +24,7 @@
         <img width="172" height="226" alt="S029" src="https://github.com/user-attachments/assets/ebf2290b-8b2d-4db1-8f71-4a69132cfa17" />
       </td>
       <td align="center">
-        <img width="170" alt="S038" src="https://github.com/user-attachments/assets/0fa89a42-5262-4fd6-911f-4e6cc8fb1240" />
+        <img width="170" height="218" alt="S038" src="https://github.com/user-attachments/assets/1fb054cb-cf7c-46cf-a143-0f9af4108a63" />
       </td>
     </tr>
     <tr>
@@ -33,20 +33,11 @@
       <td align="center">ISTJ</td>
       <td align="center">ISTJ</td>
     </tr>
+    <tr>
+      <td align="center">위키 리더</td>
+      <td align="center">UI/UX 리더</td>
+      <td align="center">팀 리더</td>
+      <td align="center">테크 리더</td>
+    </tr>
   </tbody>
 </table>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
