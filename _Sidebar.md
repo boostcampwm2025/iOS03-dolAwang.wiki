@@ -3,6 +3,13 @@
 [⛳️ 목표](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%E2%9B%B3%EF%B8%8F-%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%AA%A9%ED%91%9C)  
 [🗓️ 주간 일정표](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%97%93%EF%B8%8F-%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95%ED%91%9C)
 
+## ▪️ 팀 운영 가이드
+[🧾 PR 규칙]()
+[🌿 브랜치 전략]()
+[🏷️ 커밋 컨벤션]()
+[🧹 SwiftLint]()
+[🗺️ 마일스톤 / 라벨]()
+
 ## ▪️ 프로젝트
 [🧭 기획서](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)  
 [📱 화면 설계안](https://www.figma.com/design/SHuUhhD7RAlLo2KQAF6RMm/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=IXguTn3CR8q5H2iU-1)  
