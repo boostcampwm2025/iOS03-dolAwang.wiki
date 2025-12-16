@@ -1,5 +1,5 @@
 ## SwiftLint 규칙
-```
+```swift
 opt_in_rules: # 선택적으로 추가하는 규칙  
 - empty_count # .count == 0보다 isEmpty 사용 권장  
 - empty_string # == ""보다 isEmpty 사용 권장  
