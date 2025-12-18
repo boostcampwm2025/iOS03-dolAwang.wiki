@@ -1,8 +1,12 @@
-# TEAM 돌아왕
-> 매주 왕이 돌아왕 👑  
-
-### 포토부스를 찾아갈 필요 없이, 애플 기기만 있으면 어디서나 시작되는 인생네컷
-
+<div>
+  <div align="center">
+    <br>
+    <h2>네이버 부스트캠프 웹・모바일 10기 그룹 프로젝트</h2>
+    <strong>TEAM 돌아왕</strong>
+    <p style="font-style:italic;">매주 왕이 돌아왕 👑 (안돌아왕..)</p>
+    <br>
+    <strong>포토부스를 찾아갈 필요 없이, 애플 기기만 있으면 어디서나 시작되는 인생네컷</strong>
+    <br>
 <table>
   <thead>
     <tr>
@@ -41,3 +45,5 @@
     </tr>
   </tbody>
 </table>
+  </div>
+</div>
