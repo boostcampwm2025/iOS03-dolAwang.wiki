@@ -35,6 +35,14 @@
 ### 6주차
 
 ## 🗂️ 피드백
-- [2025.12.15 시니어 리뷰어](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2025.12.15-%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4-%ED%94%BC%EB%93%9C%EB%B0%B1)
+- [2025.12.15 시니어 리뷰어 진행 내용](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2025.12.15-%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4-%ED%94%BC%EB%93%9C%EB%B0%B1)
 
 ## 🎈 개인 기록 공간
+
+### 🧑‍💻 몽빠 공간
+
+### 🧑‍💻 리브 공간
+
+### 🧑‍💻 커로 공간
+
+### 🧑‍💻 지니 공간
