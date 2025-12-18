@@ -15,7 +15,7 @@
 [📷 미러링 부스 화면 설계안](https://www.figma.com/board/CTLrT49NyzNZEezx7jFAiZ/%EB%AF%B8%EB%9F%AC%EB%A7%81%EB%B6%80%EC%8A%A4_%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=V71yIOHKRzMpaM24-1)  
 
 [👤 유저 시나리오 (추가 이전)]()  
-[🎲 API 명세서 (추가 이전)]()
+[🎲 API 명세서 (추가 이전)]()  
 [📱 왔다감 화면 설계안(이전 설계안)](https://www.figma.com/design/SHuUhhD7RAlLo2KQAF6RMm/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=IXguTn3CR8q5H2iU-1)  
 
 ## 🗂️ 회의록
