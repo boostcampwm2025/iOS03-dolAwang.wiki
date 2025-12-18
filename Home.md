@@ -1,6 +1,5 @@
 <div>
   <div align="center">
-    <h2>네이버 부스트캠프 웹・모바일 10기 그룹 프로젝트</h2>
     <div> <img width="800" alt="image" src="https://github.com/user-attachments/assets/a451ae5b-a2dd-4f01-aef9-cc64204913ca"/> </div>
     <br>
     <strong>TEAM 돌아왕</strong>
