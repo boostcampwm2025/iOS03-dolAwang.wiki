@@ -12,7 +12,7 @@
 
 ## ▪️ 프로젝트
 [🧭 미러링부스 기획서](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)  
-[📷 미러링부스 화면 설계안](https://www.figma.com/board/CTLrT49NyzNZEezx7jFAiZ/%EB%AF%B8%EB%9F%AC%EB%A7%81%EB%B6%80%EC%8A%A4_%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=V71yIOHKRzMpaM24-1)  
+[📷 미러링부스 화면 설계안](https://www.figma.com/design/7JOGxTFogHn71WU3q8VOSZ/%EB%AF%B8%EB%9F%AC%EB%A7%81%EB%B6%80%EC%8A%A4-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=GsglDcx1sHtk6ooq-1)  
 
 [🗑️ 왔다감 기획서(이전 기획서)](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%97%91%EF%B8%8F-%EC%9D%B4%EC%A0%84-%EA%B8%B0%ED%9A%8D%EC%84%9C-(AR-SNS))  
 [🗑️ 왔다감 화면 설계안(이전 설계안)](https://www.figma.com/design/SHuUhhD7RAlLo2KQAF6RMm/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=IXguTn3CR8q5H2iU-1)  
