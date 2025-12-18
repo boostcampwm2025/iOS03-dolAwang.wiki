@@ -13,10 +13,10 @@
 ## ▪️ 프로젝트
 [🧭 기획서](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)  
 [📷 미러링 부스 화면 설계안](https://www.figma.com/board/CTLrT49NyzNZEezx7jFAiZ/%EB%AF%B8%EB%9F%AC%EB%A7%81%EB%B6%80%EC%8A%A4_%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=V71yIOHKRzMpaM24-1)  
-[📱 왔다감 화면 설계안(이전 기획안)](https://www.figma.com/design/SHuUhhD7RAlLo2KQAF6RMm/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=IXguTn3CR8q5H2iU-1)  
 
 [👤 유저 시나리오 (추가 이전)]()  
 [🎲 API 명세서 (추가 이전)]()
+[📱 왔다감 화면 설계안(이전 설계안)](https://www.figma.com/design/SHuUhhD7RAlLo2KQAF6RMm/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=IXguTn3CR8q5H2iU-1)  
 
 ## 🗂️ 회의록
 ### 1주차
@@ -24,6 +24,7 @@
 - [2025.12.09 화요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2025.12.09-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2025.12.10 수요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2025.12.10-%EC%88%98%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2025.12.11 목요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2025.12.11-%EB%AA%A9%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
 ### 2주차
 - [2025.12.15 월요일 오전](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2025.12.15-%EC%9B%94%EC%9A%94%EC%9D%BC-%EC%98%A4%EC%A0%84-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2025.12.15 월요일 오후](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2025.12.15-%EC%9B%94%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%9B%84-%ED%9A%8C%EC%9D%98%EB%A1%9D)
@@ -42,8 +43,11 @@
 ## 🎈 개인 기록 공간
 
 ### 🧑‍💻 몽빠 공간
+- [ARKit 공부](https://daegom.notion.site/ARKit-2cb1833ac0038092a4c8c457e0aac6b6?source=copy_link)
+- [Google ARCore API 검증기](https://daegom.notion.site/Google-ARCore-API-2cd1833ac00380159d00dfb8c1db63da?source=copy_link)
 
 ### 🧑‍💻 리브 공간
+- [ARKit in iOS](https://www.notion.so/ARKit-in-iOS-2ca5a7cb4d5c802e89acda0d27273de2?source=copy_link)
 
 ### 🧑‍💻 커로 공간
 
