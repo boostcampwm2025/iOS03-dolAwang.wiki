@@ -52,5 +52,6 @@
 - [ARKit in iOS](https://www.notion.so/ARKit-in-iOS-2ca5a7cb4d5c802e89acda0d27273de2?source=copy_link)
 
 ### 🧑‍💻 커로 공간
+- [Multipeer Connectivity](https://loud-peach-31c.notion.site/Multipeer-Connectivity-2d34c58a09fa8031af79d3ada9e7c3e2) 
 
 ### 🧑‍💻 지니 공간
