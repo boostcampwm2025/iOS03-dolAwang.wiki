@@ -47,6 +47,7 @@
 ### 🧑‍💻 몽빠 공간
 - [ARKit 공부](https://daegom.notion.site/ARKit-2cb1833ac0038092a4c8c457e0aac6b6?source=copy_link)
 - [Google ARCore API 검증기](https://daegom.notion.site/Google-ARCore-API-2cd1833ac00380159d00dfb8c1db63da?source=copy_link)
+- [Multipeer Connectivity에 대해](https://daegom.notion.site/Multipeer-Connectivity-2d71833ac00380b6b997f16d71cfb936?source=copy_link)
 
 ### 🧑‍💻 리브 공간
 - [ARKit in iOS](https://www.notion.so/ARKit-in-iOS-2ca5a7cb4d5c802e89acda0d27273de2?source=copy_link)
