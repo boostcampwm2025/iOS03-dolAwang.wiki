@@ -56,5 +56,6 @@
 
 ### 🧑‍💻 커로 공간
 - [Multipeer Connectivity](https://loud-peach-31c.notion.site/Multipeer-Connectivity-2d34c58a09fa8031af79d3ada9e7c3e2) 
+- [비디오 전송](https://loud-peach-31c.notion.site/2db4c58a09fa803d9655c1692d21de02?source=copy_link)
 
 ### 🧑‍💻 지니 공간
