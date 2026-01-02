@@ -59,3 +59,7 @@
 - [비디오 전송](https://loud-peach-31c.notion.site/2db4c58a09fa803d9655c1692d21de02?source=copy_link)
 
 ### 🧑‍💻 지니 공간
+- [Multipeer Connectivity](https://share.note.sx/rfd5acus#19WQR/3chlE7+xk1ztuoofxPG2mjXiP3Rl1HnIVVnFo)
+- [MJPEG](https://share.note.sx/jii4de41#ijRVdSuXbJCNBz7DsnJRdyOcBh27+DHXtRIccep433E)
+- [HEVC](https://share.note.sx/95b1gu1m#lXZckJInNYO34dR1yJxVfC02GG7O5YXlDzggk7dbZIU)
+- [HEIC](https://share.note.sx/8p7bn6k9#mGJWcEX51TFs03bgDXbkw7dOe9ndN9DnudIhvY6kw1w)
