@@ -1,6 +1,6 @@
 <div>
   <div align="center">
-    <div> <img width="800" alt="image" src="https://github.com/user-attachments/assets/a451ae5b-a2dd-4f01-aef9-cc64204913ca"/> </div>
+    <div> <img width="800" alt="image" src="https://github.com/user-attachments/assets/06cfc44c-eb9e-4123-bb7d-23b8d9615924"/> </div>
     <br>
     <strong>TEAM 돌아왕</strong>
     <p style="font-style:italic;">매주 왕이 돌아왕 👑 (안돌아왕..)</p>
