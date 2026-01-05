@@ -31,7 +31,7 @@
 - [2025.12.18 목요일 (기획 변경)](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2025.12.18-%EB%AA%A9%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ### 3주차
-- [2026.01.05 월요일 오전]()
+- [2026.01.05 월요일 오전](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2026.01.05-%EC%9B%94%EC%9A%94%EC%9D%BC-%EC%98%A4%EC%A0%84-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2026.01.05 월요일 오후]()
 
 ### 4주차
