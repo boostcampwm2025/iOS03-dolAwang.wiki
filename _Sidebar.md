@@ -34,8 +34,8 @@
 - [2026.01.05 월요일 오전](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2026.01.05-%EC%9B%94%EC%9A%94%EC%9D%BC-%EC%98%A4%EC%A0%84-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2026.01.05 월요일 오후](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2026.01.05-%EC%9B%94%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%9B%84-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2026.01.06 화요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2026.01.06-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [2026.01.07 화요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2026.01.07-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [2026.01.08 수요일]
+- [2026.01.07 수요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%81-2026.01.07-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2026.01.08 목요일]
 
 ### 4주차
 ### 5주차
