@@ -56,6 +56,7 @@
 - [Multipeer Connectivity에 대해](https://daegom.notion.site/Multipeer-Connectivity-2d71833ac00380b6b997f16d71cfb936?source=copy_link)
 - [AVCaptureSession에 대해](https://daegom.notion.site/AVCaptureSession-2d91833ac003805ea540f2312d75d7d6?source=copy_link)
 - [비디오 코덱 탐구하기](https://daegom.notion.site/2d91833ac00380b38115d126b85bc379?source=copy_link)
+- [Fastlane으로 Appbox 자동 배포 구현기](https://daegom.notion.site/Fastlane-2e61833ac00380389770f50c68e976b2?source=copy_link)
 
 ### 🧑‍💻 리브 공간
 - [ARKit in iOS](https://www.notion.so/ARKit-in-iOS-2ca5a7cb4d5c802e89acda0d27273de2?source=copy_link)
