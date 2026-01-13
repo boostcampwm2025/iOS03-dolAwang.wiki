@@ -39,7 +39,7 @@
 
 ### 4주차
 - [2026.01.12 월요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.12-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [2026.01.13 스크럼](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.13-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [2026.01.13 화요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.13-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ### 5주차
 ### 6주차
