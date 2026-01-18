@@ -72,6 +72,7 @@
 ### 🧑‍💻 커로 공간
 - [Multipeer Connectivity](https://loud-peach-31c.notion.site/Multipeer-Connectivity-2d34c58a09fa8031af79d3ada9e7c3e2) 
 - [비디오 전송](https://loud-peach-31c.notion.site/2db4c58a09fa803d9655c1692d21de02?source=copy_link)
+- [SwiftUI 화면 크기](https://www.notion.so/SwiftUI-2e84c58a09fa8011ac5edad88481deec?source=copy_link)
 
 ### 🧑‍💻 지니 공간
 - [Multipeer Connectivity](https://share.note.sx/rfd5acus#19WQR/3chlE7+xk1ztuoofxPG2mjXiP3Rl1HnIVVnFo)
