@@ -73,6 +73,7 @@
 - [Multipeer Connectivity](https://www.notion.so/Multipeer-Connectivity-2ce5a7cb4d5c80d8aaf9f39c8ec7a66c?source=copy_link)
 - [비디오 프레임 송수신](https://www.notion.so/2d65a7cb4d5c80b5bdcbf388858c8fe5?source=copy_link)
 - [사진과 프레임 합성 작업](https://www.notion.so/2e75a7cb4d5c8048a4effe10cc1567a0?source=copy_link)
+- [SwiftUI에서 이미지 비율과 크기 다루기](https://www.notion.so/SwiftUI-2ee5a7cb4d5c80528f99f994d07fea7e?source=copy_link)
 
 ### 🧑‍💻 커로 공간
 - [Multipeer Connectivity](https://loud-peach-31c.notion.site/Multipeer-Connectivity-2d34c58a09fa8031af79d3ada9e7c3e2) 
