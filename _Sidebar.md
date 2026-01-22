@@ -69,6 +69,7 @@
 - [Fastlane으로 Appbox 자동 배포 구현기](https://daegom.notion.site/Fastlane-2e61833ac00380389770f50c68e976b2?source=copy_link)
 - [Browser, Advertiser 세션 흐름 기록](https://daegom.notion.site/Browser-Advertiser-2e91833ac0038009840aca7ee5788b10?source=copy_link)
 - [n8n으로 PR 자동 리뷰 플로우 구축하기](https://daegom.notion.site/n8n-PR-2eb1833ac003807ba1f7ec97515ea243?source=copy_link)
+- [UIActivityViewController와 ShareLink](https://daegom.notion.site/Airdrop-2ed1833ac003801ebf3ad0d2c198d6fc?source=copy_link)
 
 ### 🧑‍💻 리브 공간
 - [ARKit in iOS](https://www.notion.so/ARKit-in-iOS-2ca5a7cb4d5c802e89acda0d27273de2?source=copy_link)
