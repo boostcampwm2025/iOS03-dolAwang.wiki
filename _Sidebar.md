@@ -91,3 +91,4 @@
 - [MJPEG](https://share.note.sx/jii4de41#ijRVdSuXbJCNBz7DsnJRdyOcBh27+DHXtRIccep433E)
 - [HEVC](https://share.note.sx/95b1gu1m#lXZckJInNYO34dR1yJxVfC02GG7O5YXlDzggk7dbZIU)
 - [HEIC](https://share.note.sx/8p7bn6k9#mGJWcEX51TFs03bgDXbkw7dOe9ndN9DnudIhvY6kw1w)
+- [Toast for MirroringBooth](https://www.notion.so/Toast-for-Mirroring-Booth-2f1b88a8aa5480369730c9f6e099522e?source=copy_link)
