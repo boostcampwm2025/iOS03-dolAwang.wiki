@@ -50,7 +50,7 @@
 - [2026.01.21 수요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.21-수요일)
 - [2026.01.22 목요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.22-목요일)
 - [2026.01.23 금요일 오전](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.23-금요일-오전)
-- [2026.01.23 금요일 오후]()
+- [2026.01.23 금요일 오후](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.23-금요일-오후)
 ### 6주차
 
 ## 🗂️ 데모
