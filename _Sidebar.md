@@ -87,6 +87,7 @@
 - [비디오 전송](https://loud-peach-31c.notion.site/2db4c58a09fa803d9655c1692d21de02?source=copy_link)
 - [SwiftUI 화면 크기](https://www.notion.so/SwiftUI-2e84c58a09fa8011ac5edad88481deec?source=copy_link)
 - [리팩토링 제안서](https://www.notion.so/2f34c58a09fa805cb949d1a9282e73ce?source=copy_link)
+- [사진 저장 작업 기록](https://www.notion.so/2f44c58a09fa80d29187dae08f897e08?source=copy_link)
 
 ### 🧑‍💻 지니 공간
 - [Multipeer Connectivity](https://share.note.sx/rfd5acus#19WQR/3chlE7+xk1ztuoofxPG2mjXiP3Rl1HnIVVnFo)
