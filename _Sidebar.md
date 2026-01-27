@@ -53,6 +53,7 @@
 - [2026.01.23 금요일 오후](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.23-금요일-오후)
 ### 6주차
 - [2026.01.26 월요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.26-월요일)
+- [2026.01.27 화요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.27-화요일)
 
 ## 🗂️ 데모
 - [1주차 데모](https://drive.google.com/file/d/1DUYP4oR4_hLH58i1CudLuPb0NbIqIMtO/view?usp=drive_link)
