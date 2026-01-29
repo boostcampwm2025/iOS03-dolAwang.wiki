@@ -29,7 +29,7 @@
 ## 🗂️ 데모
 - [1주차 데모](https://drive.google.com/file/d/1DUYP4oR4_hLH58i1CudLuPb0NbIqIMtO/view?usp=drive_link)
 - [2주차 데모](https://drive.google.com/file/d/1jqnhyl5J-nn9OglKD3RCLFWm2dJ40krO/view?usp=sharing)
-- [3주차 데모](https://www.dropbox.com/scl/fi/vjx8q3fo8ksmcrypf9edh/ios03.html?rlkey=6k3gisat4nrpvy8gz8hle0fjp&st=91ny7tmq&dl=0)
+- [3주차 데모](https://grjeon.github.io/iOS03_week3demo/)
 - [4주차 데모](https://drive.google.com/file/d/1FdiMkV3uj-j2U9P3jN7uoykw74ME1vn2/view?usp=sharing)
 - [5주차 데모](https://www.dropbox.com/scl/fi/vrg81h44ow06o30qxc3lv/iOS03-week5.pdf?rlkey=sec8yzlrjpuusi2vpcccn9w4c&st=r8o5f6x6&dl=0)
 - [6주차 데모]()
