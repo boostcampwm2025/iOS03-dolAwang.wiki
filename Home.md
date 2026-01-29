@@ -9,17 +9,29 @@
     <br>
     <div> <img width="800" alt="image" src="https://github.com/user-attachments/assets/06cfc44c-eb9e-4123-bb7d-23b8d9615924"/> </div>
 </div>
-<br>
+
 <div>
   <div align="center">
   <h2>함께 한 팀원들</h2>
 <table>
   <thead>
     <tr>
-      <th>S022 윤대현</th>
-      <th>S024 이상유</th>
-      <th>S029 전귀로</th>
-      <th>S038 최윤진</th>
+      <th>S022 윤대현<br>
+      <a href="https://github.com/YunDaeHyeon">
+        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
+      </a></th>
+      <th>S024 이상유<br>
+      <a href="https://github.com/sangYuLv">
+        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
+      </a></th>
+      <th>S029 전귀로<br>
+      <a href="https://github.com/GRJeon">
+        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
+      </a></th>
+      <th>S038 최윤진<br>
+      <a href="https://github.com/opficdev">
+        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
+      </a></th>
     </tr>
   </thead>
   <tbody>
@@ -38,10 +50,10 @@
       </td>
     </tr>
     <tr>
-      <td align="center">위키 리더</td>
-      <td align="center">UI/UX 리더</td>
-      <td align="center">팀 리더</td>
-      <td align="center">테크 리더</td>
+      <td align="center"><strong>위키 리더</strong></td>
+      <td align="center"><strong>UI/UX 리더</strong></td>
+      <td align="center"><strong>팀 리더</strong></td>
+      <td align="center"><strong>테크 리더</strong></td>
     </tr>
   </tbody>
 </table>
