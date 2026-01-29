@@ -61,7 +61,7 @@
 <br>
 <div>
   <div align="center">
-    <h1>미러링부스</h1>
+    <h1>미러링부스 프로젝트</h1>
     <strong>활동 타임라인</strong>
     <div> <img width="800" alt="timeline" src="https://github.com/user-attachments/assets/6f788b3e-9759-4899-891e-e5f617abd2d8" /> </div>
 </div>
