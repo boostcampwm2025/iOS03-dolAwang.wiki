@@ -70,26 +70,26 @@
   <div>
     <a href="https://github.com/boostcampwm2025/iOS03-dolAwang/milestone/1?closed=1" target="_blank">
       <img
-        alt="1주차 작업 목록"
-        src="https://img.shields.io/badge/1%EC%A3%BC%EC%B0%A8_%EC%9E%91%EC%97%85_%EB%AA%A9%EB%A1%9D-View-6155F5?style=for-the-badge" />
+        alt="3주차(개발 1주차) 작업 목록"
+        src="https://img.shields.io/badge/3주차_(개발_1주차)-작업_목록-6155F5?style=for-the-badge" />
     </a>
     &nbsp;
     <a href="https://github.com/boostcampwm2025/iOS03-dolAwang/milestone/2?closed=1" target="_blank">
       <img
-        alt="2주차 작업 목록"
-        src="https://img.shields.io/badge/2%EC%A3%BC%EC%B0%A8_%EC%9E%91%EC%97%85_%EB%AA%A9%EB%A1%9D-View-6155F5?style=for-the-badge" />
+        alt="4주차(개발 2주차) 작업 목록"
+        src="https://img.shields.io/badge/4주차_(개발_2주차)-작업 목록-FF8D28?style=for-the-badge" />
     </a>
     &nbsp;
     <a href="https://github.com/boostcampwm2025/iOS03-dolAwang/milestone/3?closed=1" target="_blank">
       <img
-        alt="3주차 작업 목록"
-        src="https://img.shields.io/badge/3%EC%A3%BC%EC%B0%A8_%EC%9E%91%EC%97%85_%EB%AA%A9%EB%A1%9D-View-6155F5?style=for-the-badge" />
+        alt="5주차(개발 3주차) 작업 목록"
+        src="https://img.shields.io/badge/5주차_(개발_3주차)-작업 목록-00C0E8?style=for-the-badge" />
     </a>
     &nbsp;
     <a href="https://github.com/boostcampwm2025/iOS03-dolAwang/milestone/4?closed=1" target="_blank">
       <img
-        alt="4주차 작업 목록"
-        src="https://img.shields.io/badge/4%EC%A3%BC%EC%B0%A8_%EC%9E%91%EC%97%85_%EB%AA%A9%EB%A1%9D-View-6155F5?style=for-the-badge" />
+        alt="6주차(개발 4주차) 작업 목록"
+        src="https://img.shields.io/badge/6주차_(개발_4주차)-작업 목록-CB30E0?style=for-the-badge" />
     </a>
   </div>
 
