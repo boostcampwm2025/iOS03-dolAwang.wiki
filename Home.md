@@ -61,10 +61,44 @@
 </table>
 </div>
 <br>
-<div>
-  <div align="center">
-    <h1>미러링부스 프로젝트</h1>
-    <strong>활동 타임라인</strong>
-    <div> <img width="800" alt="timeline" src="https://github.com/user-attachments/assets/6f788b3e-9759-4899-891e-e5f617abd2d8" /> </div>
-</div>
+<div align="center">
+  <h1>미러링부스 프로젝트</h1>
+  <strong>활동 타임라인</strong>
+  <br /><br />
 
+  <!-- 주차별 활동 목록 (안 깨지는 방식) -->
+  <div>
+    <a href="https://github.com/orgs/boostcampwm2025/projects/239/views/9" target="_blank">
+      <img
+        alt="1주차 작업 목록"
+        src="https://img.shields.io/badge/1%EC%A3%BC%EC%B0%A8_%EC%9E%91%EC%97%85_%EB%AA%A9%EB%A1%9D-View-6155F5?style=for-the-badge" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/orgs/boostcampwm2025/projects/239/views/10" target="_blank">
+      <img
+        alt="2주차 작업 목록"
+        src="https://img.shields.io/badge/2%EC%A3%BC%EC%B0%A8_%EC%9E%91%EC%97%85_%EB%AA%A9%EB%A1%9D-View-6155F5?style=for-the-badge" />
+    </a>
+    
+    <a href="https://github.com/orgs/boostcampwm2025/projects/239/views/11" target="_blank">
+      <img
+        alt="3주차 작업 목록"
+        src="https://img.shields.io/badge/3%EC%A3%BC%EC%B0%A8_%EC%9E%91%EC%97%85_%EB%AA%A9%EB%A1%9D-View-6155F5?style=for-the-badge" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/orgs/boostcampwm2025/projects/239/views/12" target="_blank">
+      <img
+        alt="4주차 작업 목록"
+        src="https://img.shields.io/badge/4%EC%A3%BC%EC%B0%A8_%EC%9E%91%EC%97%85_%EB%AA%A9%EB%A1%9D-View-6155F5?style=for-the-badge" />
+    </a>
+  </div>
+
+  <br />
+
+  <!-- 타임라인 이미지 -->
+  <img
+    width="800"
+    alt="프로젝트 타임라인"
+    src="https://github.com/user-attachments/assets/6f788b3e-9759-4899-891e-e5f617abd2d8"
+  />
+</div>
