@@ -10,8 +10,9 @@
   <div align="center">
     <h1>미러링부스</h1>
     <strong>활동 타임라인</strong>
-    <div> <img width="800" alt="timeline" src="https://github.com/user-attachments/assets/0310740a-a910-4528-8962-a91e6972d9a7" /> </div>
+    <div> <img width="800" alt="timeline" src="https://github.com/user-attachments/assets/550b66f6-979e-4074-a162-2b019676a79e" /> </div>
 </div>
+
 <br>
 <div>
   <div align="center">
