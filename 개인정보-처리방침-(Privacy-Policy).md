@@ -30,6 +30,6 @@
 <h3>7. 개인정보 보호책임자 및 문의</h3>
 <p>개인정보 관련 문의사항은 아래 연락처로 문의해 주시기 바랍니다.</p>
 <ul>
-<li><strong>이메일</strong>:</li>
+<li><strong>이메일</strong>: muunje@naver.com</li>
 </ul>
 <!-- notionvc: 681f271e-5586-40a6-a29c-962550342627 -->
