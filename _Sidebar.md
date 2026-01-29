@@ -100,3 +100,4 @@
 - [2026.01.26 월요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.26-월요일)
 - [2026.01.27 화요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.27-화요일)
 - [2026.01.28 수요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.28-수요일)
+- [2026.01.29 목요일](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.29-목요일)
