@@ -16,22 +16,10 @@
 <table>
   <thead>
     <tr>
-      <th>S022 윤대현<br>
-      <a href="https://github.com/YunDaeHyeon">
-        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
-      </a></th>
-      <th>S024 이상유<br>
-      <a href="https://github.com/sangYuLv">
-        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
-      </a></th>
-      <th>S029 전귀로<br>
-      <a href="https://github.com/GRJeon">
-        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
-      </a></th>
-      <th>S038 최윤진<br>
-      <a href="https://github.com/opficdev">
-        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
-      </a></th>
+      <th>S022 윤대현</th>
+      <th>S024 이상유</th>
+      <th>S029 전귀로</th>
+      <th>S038 최윤진</th>
     </tr>
   </thead>
   <tbody>
@@ -54,6 +42,20 @@
       <td align="center"><strong>UI/UX 리더</strong></td>
       <td align="center"><strong>팀 리더</strong></td>
       <td align="center"><strong>테크 리더</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/YunDaeHyeon">
+        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
+      </a></td>
+      <td align="center"><a href="https://github.com/sangYuLv">
+        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
+      </a></td>
+      <td align="center"><a href="https://github.com/GRJeon">
+        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
+      </a></td>
+      <td align="center"><a href="https://github.com/opficdev">
+        <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
+      </a></td>
     </tr>
   </tbody>
 </table>
