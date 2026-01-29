@@ -16,6 +16,8 @@
 [🎨 미러링부스 앱스토어 스크린샷](https://www.figma.com/design/1Z7qXupIiF4wGhZeq7qVF9/iOS03_%EC%95%B1%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7?node-id=0-1&t=Hpzv2ZWfpnc0YQ2L-1)  
 [🔐 미러링부스 개인정보 처리방침](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8-(Privacy-Policy))
 
+[🚄 Fastlane 설정 가이드](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/Fastlane-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
+
 [🗑️ 왔다감 기획서(이전 기획서)](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%97%91%EF%B8%8F-%EC%9D%B4%EC%A0%84-%EA%B8%B0%ED%9A%8D%EC%84%9C-(AR-SNS))  
 [🗑️ 왔다감 화면 설계안(이전 설계안)](https://www.figma.com/design/SHuUhhD7RAlLo2KQAF6RMm/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=IXguTn3CR8q5H2iU-1)  
 
