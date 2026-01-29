@@ -18,6 +18,9 @@
 [🗑️ 왔다감 기획서(이전 기획서)](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%97%91%EF%B8%8F-%EC%9D%B4%EC%A0%84-%EA%B8%B0%ED%9A%8D%EC%84%9C-(AR-SNS))  
 [🗑️ 왔다감 화면 설계안(이전 설계안)](https://www.figma.com/design/SHuUhhD7RAlLo2KQAF6RMm/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=IXguTn3CR8q5H2iU-1)  
 
+## ▪️ 주요 경험
+- [🔪연결 끊김 대응](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%94%AA-%EC%97%B0%EA%B2%B0-%EB%81%8A%EA%B9%80-%EB%8C%80%EC%9D%91)
+
 ## 🗂️ 데모
 - [1주차 데모](https://drive.google.com/file/d/1DUYP4oR4_hLH58i1CudLuPb0NbIqIMtO/view?usp=drive_link)
 - [2주차 데모](https://drive.google.com/file/d/1jqnhyl5J-nn9OglKD3RCLFWm2dJ40krO/view?usp=sharing)
