@@ -79,7 +79,7 @@
         alt="2주차 작업 목록"
         src="https://img.shields.io/badge/2%EC%A3%BC%EC%B0%A8_%EC%9E%91%EC%97%85_%EB%AA%A9%EB%A1%9D-View-6155F5?style=for-the-badge" />
     </a>
-    
+    &nbsp;
     <a href="https://github.com/orgs/boostcampwm2025/projects/239/views/11" target="_blank">
       <img
         alt="3주차 작업 목록"
