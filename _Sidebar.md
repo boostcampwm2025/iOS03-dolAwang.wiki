@@ -22,9 +22,9 @@
 [🗑️ 왔다감 화면 설계안(이전 설계안)](https://www.figma.com/design/SHuUhhD7RAlLo2KQAF6RMm/%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%95%88?node-id=0-1&t=IXguTn3CR8q5H2iU-1)  
 
 ## ▪️ 주요 경험
-- [🔪 연결 끊김 대응](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%94%AA-%EC%97%B0%EA%B2%B0-%EB%81%8A%EA%B9%80-%EB%8C%80%EC%9D%91)
-- [🔫 권한 요청](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%94%AB-%EA%B6%8C%ED%95%9C-%EC%9A%94%EC%B2%AD)
-- [🛜 Connectivity 통신 과정](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%86%B5%EC%8B%A0-%EA%B3%BC%EC%A0%95)
+[🔪 연결 끊김 대응](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%94%AA-%EC%97%B0%EA%B2%B0-%EB%81%8A%EA%B9%80-%EB%8C%80%EC%9D%91)  
+[🔫 권한 요청](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%94%AB-%EA%B6%8C%ED%95%9C-%EC%9A%94%EC%B2%AD)  
+[🛜 Connectivity 통신 과정](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%86%B5%EC%8B%A0-%EA%B3%BC%EC%A0%95)  
 
 ## 🗂️ 데모
 - [1주차 데모](https://drive.google.com/file/d/1DUYP4oR4_hLH58i1CudLuPb0NbIqIMtO/view?usp=drive_link)
