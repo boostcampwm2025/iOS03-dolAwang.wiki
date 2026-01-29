@@ -1,5 +1,5 @@
 <div style="text-align: center;">
-    <h2 style="text-align: center;">🗃️ 회의록</h2>
+    <h2>🗃️ 회의록</h2>
     <br>
     <table style="margin: auto; text-align: center; border-collapse: collapse;">
       <thead>
