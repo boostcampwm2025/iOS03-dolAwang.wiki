@@ -8,14 +8,7 @@
 <br>
 <div>
   <div align="center">
-    <h1>미러링부스</h1>
-    <strong>활동 타임라인</strong>
-    <div> <img width="800" alt="timeline" src="https://github.com/user-attachments/assets/6f788b3e-9759-4899-891e-e5f617abd2d8" /> </div>
-</div>
-
-<br>
-<div>
-  <div align="center">
+  <h2>함께 한 팀원들</h2>
 <table>
   <thead>
     <tr>
@@ -41,12 +34,6 @@
       </td>
     </tr>
     <tr>
-      <td align="center">ENFJ</td>
-      <td align="center">ISTJ</td>
-      <td align="center">ISTJ</td>
-      <td align="center">ISTJ</td>
-    </tr>
-    <tr>
       <td align="center">위키 리더</td>
       <td align="center">UI/UX 리더</td>
       <td align="center">팀 리더</td>
@@ -54,5 +41,12 @@
     </tr>
   </tbody>
 </table>
+</div>
+<br>
+<div>
+  <div align="center">
+    <h1>미러링부스</h1>
+    <strong>활동 타임라인</strong>
+    <div> <img width="800" alt="timeline" src="https://github.com/user-attachments/assets/6f788b3e-9759-4899-891e-e5f617abd2d8" /> </div>
 </div>
 
