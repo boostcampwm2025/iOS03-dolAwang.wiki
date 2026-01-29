@@ -1,6 +1,6 @@
 <div>
   <div align="center">
-    <h1>TEAM 돌아왕</h1>
+    <h1>👊 TEAM 돌아왕</h1>
     <p style="font-style:italic;">매주 왕이 돌아왕 👑</p>
     <blockquote>
       매주 리더를 바꾼다는 의미의 팀명입니다.<br>
@@ -62,7 +62,7 @@
 </div>
 <br>
 <div align="center">
-  <h1>미러링부스 프로젝트</h1>
+  <h1>📸 미러링부스 프로젝트</h1>
   <strong>활동 타임라인</strong>
   <br /><br />
 
