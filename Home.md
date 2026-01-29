@@ -1,10 +1,16 @@
 <div>
   <div align="center">
-    <div> <img width="800" alt="image" src="https://github.com/user-attachments/assets/06cfc44c-eb9e-4123-bb7d-23b8d9615924"/> </div>
-    <br>
-    <strong>TEAM 돌아왕</strong>
+    <h1>TEAM 돌아왕</h1>
     <p style="font-style:italic;">매주 왕이 돌아왕 👑 (안돌아왕..)</p>
-    <h3>포토부스를 찾아갈 필요 없이, 애플 기기만 있으면 어디서나 시작되는 인생N컷</h3>
+    <br>
+    <div> <img width="800" alt="image" src="https://github.com/user-attachments/assets/06cfc44c-eb9e-4123-bb7d-23b8d9615924"/> </div>
+</div>
+<br>
+<div>
+  <div align="center">
+    <h1>미러링부스</h1>
+    <strong>활동 타임라인</strong>
+    <div> <img width="800" alt="timeline" src="https://github.com/user-attachments/assets/0310740a-a910-4528-8962-a91e6972d9a7" /> </div>
 </div>
 <br>
 <div>
