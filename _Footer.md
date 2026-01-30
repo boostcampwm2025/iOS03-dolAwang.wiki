@@ -71,7 +71,7 @@
           <td><a href="https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.27-화요일">바로가기</a></td>
           <td><a href="https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.28-수요일">바로가기</a></td>
           <td><a href="https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.29-목요일">바로가기</a></td>
-          <td>--</td>
+          <td><a href="https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.30-금요일">바로가기</a></td>
         </tr>
       </tbody>
     </table>
