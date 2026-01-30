@@ -34,7 +34,7 @@
 - [3주차 데모](https://grjeon.github.io/iOS03_week3demo/)
 - [4주차 데모](https://drive.google.com/file/d/1FdiMkV3uj-j2U9P3jN7uoykw74ME1vn2/view?usp=sharing)
 - [5주차 데모](https://www.dropbox.com/scl/fi/vrg81h44ow06o30qxc3lv/iOS03-week5.pdf?rlkey=sec8yzlrjpuusi2vpcccn9w4c&st=r8o5f6x6&dl=0)
-- [6주차 데모]()
+- [6주차 데모](https://www.dropbox.com/scl/fi/p13zi3izoearvzqouhmf9/ios03_week6.pdf?rlkey=03igdj5ww8lmjc66cr5j4bw6h&st=7npxnvx3&dl=0)
 - [최종 발표]()
 
 ## 🗂️ 피드백
