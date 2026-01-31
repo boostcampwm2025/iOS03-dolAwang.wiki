@@ -62,6 +62,7 @@
 - [사진과 프레임 합성 작업](https://www.notion.so/2e75a7cb4d5c8048a4effe10cc1567a0?source=copy_link)
 - [SwiftUI에서 이미지 비율과 크기 다루기](https://www.notion.so/SwiftUI-2ee5a7cb4d5c80528f99f994d07fea7e?source=copy_link)
 - [사용자 권한 요청 및 확인하기](https://www.notion.so/2f05a7cb4d5c8067a686e9570d7f1118?source=copy_link)
+- [포즈 추천 기능 개발](https://www.notion.so/2f45a7cb4d5c80679db5e941635b67d9?source=copy_link)
 
 ### 🧑‍💻 커로(S029) 공간
 - [Multipeer Connectivity](https://loud-peach-31c.notion.site/Multipeer-Connectivity-2d34c58a09fa8031af79d3ada9e7c3e2) 
