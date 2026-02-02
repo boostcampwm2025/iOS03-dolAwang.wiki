@@ -55,6 +55,7 @@
 - [n8n으로 PR 자동 리뷰 플로우 구축하기](https://daegom.notion.site/n8n-PR-2eb1833ac003807ba1f7ec97515ea243?source=copy_link)
 - [UIActivityViewController와 ShareLink](https://daegom.notion.site/Airdrop-2ed1833ac003801ebf3ad0d2c198d6fc?source=copy_link)
 - [공유 기능 구현 시 발생한 문제 정리](https://daegom.notion.site/2f41833ac00380f7a3f1def491e79061?source=copy_link)
+- [AsyncStream에 대해 알아보자](https://daegom.notion.site/AsyncStream-2fb1833ac00380168aa6f7d6a4f2dacf?source=copy_link)
 
 ### 🧑‍💻 리브(S024) 공간
 - [ARKit in iOS](https://www.notion.so/ARKit-in-iOS-2ca5a7cb4d5c802e89acda0d27273de2?source=copy_link)
