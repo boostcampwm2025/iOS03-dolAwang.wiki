@@ -81,8 +81,8 @@
             <a href="https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.02.04-%EC%88%98%EC%9A%94%EC%9D%BC-%EC%98%A4%EC%A0%84">오전</a> /
             <a href="https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.02.04-%EC%88%98%EC%9A%94%EC%9D%BC-%EC%98%A4%ED%9B%84">오후</a>
           </td>
-          <td><a href="https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.29-목요일">바로가기</a></td>
-          <td><a href="https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.01.30-금요일">바로가기</a></td>
+          <td><a href="https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/2026.02.05-%EB%AA%A9%EC%9A%94%EC%9D%BC">바로가기</a></td>
+          <td><a href="https://github.com/boostcampwm2025/iOS03-dolAwang/wiki">--</a></td>
         </tr>
       </tbody>
     </table>
