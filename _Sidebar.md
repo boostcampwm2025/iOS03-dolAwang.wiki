@@ -28,6 +28,7 @@
 [🙋 사용자 피드백 대응](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/사용자-피드백-대응)<br>
 [📱 동적 UI](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/동적-UI)<br>
 [📟 Advertiser Browser 개조(콜백 제거)](http://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%9F-Advertiser-Browser-%EA%B0%9C%EC%A1%B0(%EC%BD%9C%EB%B0%B1-%EC%A0%9C%EA%B1%B0))
+[🍎 App Store 심사 대응](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/App-Store-%EC%8B%AC%EC%82%AC-%EB%8C%80%EC%9D%91-%EA%B8%B0%EB%A1%9D)
 
 ## 🗂️ 데모
 - [1주차 데모](https://drive.google.com/file/d/1DUYP4oR4_hLH58i1CudLuPb0NbIqIMtO/view?usp=drive_link)
