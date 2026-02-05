@@ -91,14 +91,19 @@
         alt="6주차(개발 4주차) 작업 목록"
         src="https://img.shields.io/badge/6주차_(개발_4주차)-작업 목록-CB30E0?style=for-the-badge" />
     </a>
+    &nbsp;
+    <a href="https://github.com/boostcampwm2025/iOS03-dolAwang/milestone/5?closed=1" target="_blank">
+      <img
+        alt="7주차(리팩토링) 작업 목록"
+        src="https://img.shields.io/badge/7주차_(리팩토링)-작업 목록-FFCC00?style=for-the-badge" />
+    </a>
   </div>
-
   <br />
 
   <!-- 타임라인 이미지 -->
   <img
     width="800"
     alt="프로젝트 타임라인"
-    src="https://github.com/user-attachments/assets/6f788b3e-9759-4899-891e-e5f617abd2d8"
+    src="https://github.com/user-attachments/assets/3d76377c-d233-492e-870c-ca00ff1a8e88"
   />
 </div>
