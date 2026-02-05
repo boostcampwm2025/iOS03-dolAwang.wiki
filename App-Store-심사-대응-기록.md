@@ -28,7 +28,7 @@
 
 **Apple 피드백**
 
-<img width="823" height="314" alt="image" src="https://github.com/user-attachments/assets/bdec6fe1-d8d7-4dcd-ae07-cdc194a354a5" />
+<img width="823" alt="image" src="https://github.com/user-attachments/assets/bdec6fe1-d8d7-4dcd-ae07-cdc194a354a5" />
 
 **해결 방안**
 - Apple Watch 앱 아이콘의 배경색을 밝은 색상으로 변경하여 원형이 인식되도록 수정
@@ -38,7 +38,7 @@
 
 **Apple 피드백**
 
-<img width="1075" height="511" alt="image" src="https://github.com/user-attachments/assets/7578fcf1-f099-43dd-bd3e-7ffc481e0b73" />
+<img width="1075" alt="image" src="https://github.com/user-attachments/assets/7578fcf1-f099-43dd-bd3e-7ffc481e0b73" />
 
 ---
 
@@ -70,7 +70,7 @@
 
 **Apple 피드백 (2026.02.04 오후 4:24)**
 
-<img width="761" height="379" alt="image" src="https://github.com/user-attachments/assets/0e7b7861-f0e2-4772-8172-442b0ff6a61e" />
+<img width="761" alt="image" src="https://github.com/user-attachments/assets/0e7b7861-f0e2-4772-8172-442b0ff6a61e" />
 
 ### 💬 팀 소명 (2026.02.04 오후 4:39)
 
@@ -92,7 +92,7 @@ Apple Connect 회신 기능을 통해 앱의 핵심 가치와 기기별 역할�
 
 **Apple 피드백**
 
-<img width="864" height="421" alt="image" src="https://github.com/user-attachments/assets/05219121-386c-4c23-90ac-994aa6f9fd2b" />
+<img width="864" alt="image" src="https://github.com/user-attachments/assets/05219121-386c-4c23-90ac-994aa6f9fd2b" />
 
 ### 🔍 분석
 - 이전까지는 "미러링 기기로서의 워치 연결" 문제로 오해
