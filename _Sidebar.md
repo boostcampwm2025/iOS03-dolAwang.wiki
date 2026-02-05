@@ -27,7 +27,7 @@
 [🛜 Connectivity 통신 과정](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%86%B5%EC%8B%A0-%EA%B3%BC%EC%A0%95)  
 [🙋 사용자 피드백 대응](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/사용자-피드백-대응)<br>
 [📱 동적 UI](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/동적-UI)<br>
-[📟 Advertiser Browser 개조(콜백 제거)](http://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%9F-Advertiser-Browser-%EA%B0%9C%EC%A1%B0(%EC%BD%9C%EB%B0%B1-%EC%A0%9C%EA%B1%B0))
+[📟 Advertiser Browser 개조(콜백 제거)](http://github.com/boostcampwm2025/iOS03-dolAwang/wiki/%F0%9F%93%9F-Advertiser-Browser-%EA%B0%9C%EC%A1%B0(%EC%BD%9C%EB%B0%B1-%EC%A0%9C%EA%B1%B0))  
 [🍎 App Store 심사 대응](https://github.com/boostcampwm2025/iOS03-dolAwang/wiki/App-Store-%EC%8B%AC%EC%82%AC-%EB%8C%80%EC%9D%91-%EA%B8%B0%EB%A1%9D)
 
 ## 🗂️ 데모
