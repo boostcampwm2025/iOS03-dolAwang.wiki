@@ -73,6 +73,7 @@
 - [리팩토링 제안서](https://www.notion.so/2f34c58a09fa805cb949d1a9282e73ce?source=copy_link)
 - [사진 저장 작업 기록](https://www.notion.so/2f44c58a09fa80d29187dae08f897e08?source=copy_link)
 - [와이파이 없는 Multipeer Connectivity](https://loud-peach-31c.notion.site/Multipeer-Connectivity-2fd4c58a09fa800a8a8df485dad9a526?source=copy_link)
+- [Wireshark(멀티피어 관측)](https://loud-peach-31c.notion.site/Wireshark-3104c58a09fa80bf826af45748474bc2?source=copy_link)
 
 ### 🧑‍💻 지니(S038) 공간
 - [Multipeer Connectivity](https://share.note.sx/rfd5acus#19WQR/3chlE7+xk1ztuoofxPG2mjXiP3Rl1HnIVVnFo)
