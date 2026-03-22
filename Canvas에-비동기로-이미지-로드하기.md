@@ -1,10 +1,11 @@
 > [!NOTE]
-> [259번 이슈](https://github.com/boostcampwm2025/iOS03-dolAwang/issues/259) 해결 스토리를 작성한 문서입니다
+> [259번 이슈](https://github.com/boostcampwm2025/iOS03-dolAwang/issues/259),
+> [317번 이슈](https://github.com/boostcampwm2025/iOS03-dolAwang/issues/317) 해결 스토리를 작성한 문서입니다
 
 
 ## 1. LocalAsyncImage 사용
 ### 의도
-- 잘 구현되어 있는 [LocalAsyncImage](https://github.com/boostcampwm2025/iOS03-dolAwang/blob/develop/mirroringBooth/mirroringBooth/Device/Mirroring/PhotoComposition/Component/LocalAsyncImage.swift) 를 그대로 사용하기 위해서
+- 구현되어 있는 [LocalAsyncImage](https://github.com/boostcampwm2025/iOS03-dolAwang/blob/develop/mirroringBooth/mirroringBooth/Device/Mirroring/PhotoComposition/Component/LocalAsyncImage.swift) 를 그대로 사용하기 위해서
 - Canvas가 규칙적인 형태로 구성되었기 때문에 `.offset` 모디파이어를 사용하면 구현도 쉬울 것이라고 생각함
 
 ### 코드
@@ -366,16 +367,44 @@ struct PhotoFramePreview: View {
 - 이미지를 선택하고 저장하려고 시도하면 선택했던 이미지들이 사라지는 현상이 발생했습니다
 - Canvas 특성 상 비동기로 이미지를 불러오는 것이 지원되지 않는 것 같았습니다 ~~혹은 비동기 메서드가 호출되지 않는 것..?~~
 
-## 3. 결과
-- 기존 방식 유지
-  - LocalAsyncImage는 뷰를 계속 띄우는 형태여서 사진이 추가된 이후에도 메모리 사용률이 줄어들지 않고 그대로 유지되는 현상이 존
-  - 비동기성 형태로 구현한 방법은 메모리 사용 피크가 기존 대비 약 90MB 증가
-  - 기존 방식이 큰 문제도 없었음
+## 3. 비동기로 이미지를 로드하는 객체 구현 및 적용 (최종)
+- [해결 PR](https://github.com/boostcampwm2025/iOS03-dolAwang/pull/318)
 
-- 각 구현 방법에 대해 메모리 사용률 체크 (테이블 작성으로 했으나 영상이 안보이는...😂)
+### 기존 방식에 추가 혹은 수정된 부분
+- Photo.imageData 계산 프로퍼티를 제거해 모델이 파일 I/O를 직접 수행하지 않도록 수정했습니다.
+- PhotoImageLoader를 추가해 단일 이미지와 다중 이미지 로딩을 한 곳에서 처리하도록 구성했습니다.
+- PhotoFramePreview는 [URL: UIImage] 상태를 사용해 이미 로드된 이미지를 재사용하고, 없는 이미지만 .task에서 비동기로 불러오도록 변경했습니다.
+- PhotoComposer는 합성 렌더링 전에 필요한 이미지를 먼저 로드한 뒤 PhotoFramePreview에 전달하도록 수정했습니다.
+- ResultView는 렌더링 결과 생성 시 await PhotoComposer.render(with:)를 호출하도록 변경했습니다.
+
+4. ## 각 구현 방법에 대해 메모리 사용률 체크
+
+<table>
+<tr>
+<td width="25%">
 
 https://github.com/user-attachments/assets/9ceee994-b97f-4fa9-8e9b-c3837d4f70c2
 
+</td>
+<td width="25%">
+
 https://github.com/user-attachments/assets/8bc77e57-515f-484d-81f1-b75db3ba2513 
 
+</td>
+<td width="25%">
+
 https://github.com/user-attachments/assets/ba93c1f1-ce4d-41b0-8c73-2b101b23eec3
+
+</td>
+<td width="25%">
+
+https://github.com/user-attachments/assets/7a62b25e-4e7c-4569-85f3-c58933c8d58f
+
+</td>
+<tr>
+<td align="center">개선 전</td>
+<td align="center">LocalAsyncImage  적용</td>
+<td align="center">Canvas + async 메서드</td>
+<td align="center">PhotoImageLoader 적용</td>
+</tr>
+</tr>
