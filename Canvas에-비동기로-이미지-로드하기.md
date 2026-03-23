@@ -162,8 +162,8 @@ struct PhotoFramePreview: View {
 
 <img alt="image" src="https://github.com/user-attachments/assets/a35d5fc8-3abc-44ab-83ff-1dd6ca986399" />
 
-- 이미지를 선택하고 저장하려고 시도하면 선택했던 이미지들이 사라지는 현상이 발생했습니다
-- Canvas 특성 상 비동기로 이미지를 불러오는 것이 지원되지 않는 것 같았습니다 ~~혹은 비동기 메서드가 호출되지 않는 것..?~~
+- 이미지를 선택하고 저장하려고 시도하면 선택했던 이미지들이 사라지는 현상이 발생
+- Canvas 특성 상 비동기로 이미지를 불러오는 것이 지원되지 않는 것 같음 ~~혹은 비동기 메서드가 호출되지 않는 것..?~~
 
 ## 2. Canvas + async 메서드 
 ### 의도
@@ -364,18 +364,18 @@ struct PhotoFramePreview: View {
 
 <img alt="image" src="https://github.com/user-attachments/assets/a35d5fc8-3abc-44ab-83ff-1dd6ca986399" />
 
-- 이미지를 선택하고 저장하려고 시도하면 선택했던 이미지들이 사라지는 현상이 발생했습니다
+- 이미지를 선택하고 저장하려고 시도하면 선택했던 이미지들이 사라지는 현상이 발생
 - Canvas 특성 상 비동기로 이미지를 불러오는 것이 지원되지 않는 것 같았습니다 ~~혹은 비동기 메서드가 호출되지 않는 것..?~~
 
 ## 3. 비동기로 이미지를 로드하는 객체 구현 및 적용 (최종)
 - [해결 PR](https://github.com/boostcampwm2025/iOS03-dolAwang/pull/318)
 
 ### 기존 방식에 추가 혹은 수정된 부분
-- Photo.imageData 계산 프로퍼티를 제거해 모델이 파일 I/O를 직접 수행하지 않도록 수정했습니다.
-- PhotoImageLoader를 추가해 단일 이미지와 다중 이미지 로딩을 한 곳에서 처리하도록 구성했습니다.
-- PhotoFramePreview는 [URL: UIImage] 상태를 사용해 이미 로드된 이미지를 재사용하고, 없는 이미지만 .task에서 비동기로 불러오도록 변경했습니다.
-- PhotoComposer는 합성 렌더링 전에 필요한 이미지를 먼저 로드한 뒤 PhotoFramePreview에 전달하도록 수정했습니다.
-- ResultView는 렌더링 결과 생성 시 await PhotoComposer.render(with:)를 호출하도록 변경했습니다.
+- Photo.imageData 계산 프로퍼티를 제거해 모델이 파일 I/O를 직접 수행하지 않도록 수정
+- PhotoImageLoader를 추가해 단일 이미지와 다중 이미지 로딩을 한 곳에서 처리하도록 구성
+- PhotoFramePreview는 [URL: UIImage] 상태를 사용해 이미 로드된 이미지를 재사용하고, 없는 이미지만 .task에서 비동기로 불러오도록 변경
+- PhotoComposer는 합성 렌더링 전에 필요한 이미지를 먼저 로드한 뒤 PhotoFramePreview에 전달하도록 수정
+- ResultView는 렌더링 결과 생성 시 await PhotoComposer.render(with:)를 호출하도록 변경
 
 4. ## 각 구현 방법에 대해 메모리 사용률 체크
 
